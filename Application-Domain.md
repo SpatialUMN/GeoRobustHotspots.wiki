@@ -21,12 +21,12 @@ of the serial crimes diffuse within a radius around an anchor point of a crimina
 
 ***
 
->[1] J. Snow, On the mode of communication of cholera. John Churchill, 1855.
-[2] G. F. Pyle, Applied medical geography. VH Winstond and Sons, 1979.
-[3] R. M. Merrill, Introduction to epidemiology. Jones & Bartlett Publishers, 2013.
-[4] J. F. Mosha et al., “Epidemiology of subpatent plasmodium falciparum infection: implications for detection of hotspots with imperfect diagnostics,” Malar J, vol. 12, no. 221, pp. 10–1186, 2013.
-[5] A. Sifferlin, “The 5 Biggest Mistakes in the Ebola Outbreak,” Time Magazine, http://time.com/3426642/the-5-biggest-mistakes-in-theebola-outbreak-so-far/, Sept 25 2014.
-[6] P. J. Brantingham and P. L. Brantingham, Environmental criminology. Sage Publications Beverly Hills, CA, 1981.
-[7] L. W. Kennedy and D. R. Forde, “Routine activities and crime: An analysis of victimization in canada*,” Criminology, vol. 28, no. 1, pp. 137–152, 1990.
-[8] J. Eck et al., “Mapping crime: Understanding hotspots,” 2005.
+>[1] J. Snow, On the mode of communication of cholera. John Churchill, 1855.  
+[2] G. F. Pyle, Applied medical geography. VH Winstond and Sons, 1979.  
+[3] R. M. Merrill, Introduction to epidemiology. Jones & Bartlett Publishers, 2013.  
+[4] J. F. Mosha et al., “Epidemiology of subpatent plasmodium falciparum infection: implications for detection of hotspots with imperfect diagnostics,” Malar J, vol. 12, no. 221, pp. 10–1186, 2013.  
+[5] A. Sifferlin, “The 5 Biggest Mistakes in the Ebola Outbreak,” Time Magazine, http://time.com/3426642/the-5-biggest-mistakes-in-theebola-outbreak-so-far/, Sept 25 2014.  
+[6] P. J. Brantingham and P. L. Brantingham, Environmental criminology. Sage Publications Beverly Hills, CA, 1981.  
+[7] L. W. Kennedy and D. R. Forde, “Routine activities and crime: An analysis of victimization in canada*,” Criminology, vol. 28, no. 1, pp. 137–152, 1990.  
+[8] J. Eck et al., “Mapping crime: Understanding hotspots,” 2005.  
 [9] L. N. Boggess, R. T. Greenbaum, and G. E. Tita, “Does crime drive housing sales? evidence from los angeles,” Journal of Crime and Justice, vol. 36, no. 3, pp. 299–318, 2013.
