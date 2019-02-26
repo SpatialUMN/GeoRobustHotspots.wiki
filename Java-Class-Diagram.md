@@ -1,0 +1,1 @@
+![diagram](https://github.com/SpatialUMN/GeoRobustHotspots/blob/master/image/Geo_diagram.png)
