@@ -7,7 +7,8 @@ Study area S is the minimum orthogonal bounding rectangle of P in the two dimens
 #### Definition 3:   
 Given center coordinates (x, y), Circle C is the closed curve where any point on its perimeter is equidistant with a radius r to its center. Each C has three parameters: x, y coordinates of its center and its radius r. The area of C is denoted by area<sub>C</sub>.  
 
-#### Definition 4: Log Likelihood Ratio (Log LR<sub>C</sub>) is the interest measure that is used as the test statistic for a candidate circle C [15], [18], [19]. The equation can be shown as;
+#### Definition 4:   
+Log Likelihood Ratio (Log LR<sub>C</sub>) is the interest measure that is used as the test statistic for a candidate circle C [15], [18], [19]. The equation can be shown as;
 
 ![math1](https://github.com/SpatialUMN/GeoRobustHotspots/blob/master/image/math1.PNG)  
 
