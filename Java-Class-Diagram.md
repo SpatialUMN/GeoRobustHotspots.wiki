@@ -1,1 +1,1 @@
-![geo-diagram](https://github.com/SpatialUMN/GeoRobustHotspots/blob/master/image/Geo_diagram.png)
+![geo-diagram](https://github.com/SpatialUMN/GeoRobustHotspots/blob/master/image/Geo_class.png)
